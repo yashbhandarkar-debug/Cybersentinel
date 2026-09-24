@@ -1,0 +1,78 @@
+
+--- New Scan ---
+Target: 127.0.0.1
+
+--- New Scan ---
+Target: 127.0.0.1
+===================================
+open ports:0
+closed ports:6
+
+--- New Scan ---
+Target: 127.0.0.1
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.239247798919678seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.233338832855225seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.281680822372437seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.252052783966064seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.259433269500732seconds
+
+--- New Scan ---
+Target: 198.0.0.1
+
+--- New Scan ---
+Target: 192.168.56.1
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.319818258285522seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+clFosed ports:6
+scan completed in 12.243090152740479seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.226141929626465seconds
+
+--- New Scan ---
+Target: 192.0.0.1

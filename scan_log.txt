@@ -1,0 +1,100 @@
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.253879070281982seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.232117176055908seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.208341598510742seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.01159930229187seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.010718822479248seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.009156703948975seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.00743818283081seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.009865283966064seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Timestamp: 2026-09-23 17:55:39
+Risk Score: 0
+Risk Level: LOW
+Open ports: 0
+Closed ports: 6
+Scan completed in 12.294804573059082 seconds
+===================================
+
+--- New Scan ---
+Target: 127.0.0.1
+Timestamp: 2026-09-24 17:38:28
+Risk Score: 0
+Risk Level: LOW
+Open ports: 0
+Closed ports: 6
+Scan completed in 12.244576215744019 seconds
+===================================

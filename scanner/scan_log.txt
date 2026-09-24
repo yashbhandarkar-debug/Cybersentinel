@@ -1,0 +1,30 @@
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.24184250831604seconds
+
+--- New Scan ---
+Target: 192.168.56.1
+Risk Score: 0
+Risk Level: LOW
+No predefined risky ports detected
+===================================
+open ports:0
+closed ports:6
+scan completed in 12.270609855651855seconds
+
+--- New Scan ---
+Target: 127.0.0.1
+Timestamp: 2026-09-23 17:32:29
+Risk Score: 0
+Risk Level: LOW
+Open ports: 0
+Closed ports: 6
+Scan completed in 12.191958904266357 seconds
+===================================
